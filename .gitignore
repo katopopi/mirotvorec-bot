@@ -1,0 +1,8 @@
+# Файл .gitignore
+node_modules/
+.env
+data/
+*.log
+.DS_Store
+temp_*.json
+*.tmp
